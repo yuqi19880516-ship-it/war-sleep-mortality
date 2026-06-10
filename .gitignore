@@ -1,0 +1,6 @@
+# regenerable hourly-pageview cache (fetched from the public Wikimedia API on first run)
+figures/_cache/
+**/_cache/
+__pycache__/
+*.pyc
+.DS_Store
