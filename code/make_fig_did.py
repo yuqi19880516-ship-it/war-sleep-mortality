@@ -47,5 +47,5 @@ ax.set_ylabel('night-share diff vs control pool, vs week −1 (pp)')
 ax.set_title(f'Fig 8  Event-study with placebo envelope\nUkraine step at the invasion is the largest of 21 editions (permutation p = {res["pval"]:.3f}); '
              f'acute spike decays by ~τ+7',fontsize=9.5)
 ax.legend(fontsize=8,loc='upper right')
-fig.tight_layout(); fig.savefig(f'{OUT}/figures/fig8_event_study.png'); plt.close(fig)
+fig.tight_layout(); fig.savefig(f'{OUT}/figures/fig2_event_study.png'); plt.close(fig)
 print(f"FIG8 ok — UA ATT={res['ua_att']:+.2f}pp rank {res['rank']}/{res['n']} p={res['pval']:.3f}")

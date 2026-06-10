@@ -41,7 +41,7 @@ ax.set_title(f'Fig 7  A Ukraine-specific nocturnal anomaly persists every war ye
              f'NOT read as worsening sleep — composition/diaspora drift cannot be netted out)',
              fontsize=8.5)
 ax.legend(fontsize=8,loc='upper left')
-fig.tight_layout(); fig.savefig(f'{OUT}/figures/fig7_season_controlled_anomaly.png'); plt.close(fig)
+fig.tight_layout(); fig.savefig(f'{OUT}/figures/fig5_season_controlled_anomaly.png'); plt.close(fig)
 print("FIG7 ok — UA:",{k:round(v,2) for k,v in uk.items()})
 print("control mean:",{k:round(v,2) for k,v in cm.items()})
 print("double-diff (UA-controls):",{k:round(v,2) for k,v in dd.items()})

@@ -100,7 +100,7 @@ try:
     ax.set_xlabel('ISO week, 2022'); ax.set_ylabel('night share (% activity in local 00–05h)')
     ax.set_title('Fig 2  The rupture is war-specific\nUkraine steps up at the invasion week; Poland stays flat',fontsize=10)
     ax.legend(fontsize=8)
-    fig.tight_layout(); fig.savefig(f'{OUT}/fig2_did_poland.png'); plt.close(fig)
+    fig.tight_layout(); fig.savefig(f'{OUT}/figED1_did_poland.png'); plt.close(fig)
     done.append(f"FIG2 ok  UA w7={uk_w.get(7,float('nan')):.1f} w8={uk_w.get(8,float('nan')):.1f} w9={uk_w.get(9,float('nan')):.1f}")
 except Exception as e:
     done.append(f'FIG2 FAIL {type(e).__name__} {e}')

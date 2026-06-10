@@ -62,7 +62,7 @@ ax.set_ylim(0,None); ax.set_xlim(0.3,1.0)
 ax.set_title('Fig 5  The hidden toll is of the same order as the visible one\nsleep-mediated excess deaths vs how much is honestly charged to sleep',fontsize=10)
 ax.legend(fontsize=8,loc='upper left')
 ax.yaxis.set_major_formatter(lambda x,_:f'{x/1000:.0f}k')
-fig.tight_layout(); fig.savefig(f'{OUT}/fig5_hidden_toll_vs_cf.png'); plt.close(fig)
+fig.tight_layout(); fig.savefig(f'{OUT}/fig6_hidden_toll_vs_cf.png'); plt.close(fig)
 
 # ============ FIG 6: cumulative debt over time (cf=0.40 transparent central) ============
 CF=0.40
@@ -98,7 +98,7 @@ ax.set_xlabel('year'); ax.set_ylabel('cumulative sleep-mediated excess deaths (c
 ax.set_ylim(0,None)
 ax.set_title('Fig 6  A mortality debt that outlasts the war\ndeaths keep accruing after the guns fall silent',fontsize=10)
 ax.yaxis.set_major_formatter(lambda x,_:f'{x/1000:.0f}k')
-fig.tight_layout(); fig.savefig(f'{OUT}/fig6_debt_over_time.png'); plt.close(fig)
+fig.tight_layout(); fig.savefig(f'{OUT}/fig7_debt_over_time.png'); plt.close(fig)
 
 print(f"FIG5 ok  cf=0.40: to-date {td_med[i50]:,.0f}  incl-tail {tt_med[i50]:,.0f}  (doc {DOC:,})")
 print(f"FIG6 ok  cf=0.40: realised(2026)≈{med[icut]:,.0f}  by-2035≈{med[-1]:,.0f}")
